@@ -9,9 +9,9 @@ package LLMClient where
   version := v!"0.13.0"
   leanOptions := #[⟨`warningAsError, true⟩]
 
-require json from git "https://github.com/paulbutcher/lean-json"@"v0.3.1"
-require leancurl from git "https://github.com/paulbutcher/leancurl"@"v0.3.3"
-require leanaws from git "https://github.com/paulbutcher/lean-aws"@"v0.3.2"
+require json from git "https://github.com/paulbutcher/lean-json"@"v0.5.1"
+require leancurl from git "https://github.com/paulbutcher/leancurl"@"v0.4.0"
+require leanaws from git "https://github.com/paulbutcher/lean-aws"@"v0.5.0"
 
 @[default_target] lean_lib LLMClient
 
